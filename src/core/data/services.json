@@ -1,0 +1,352 @@
+{
+  "google-analytics.com": {
+    "organisation": "Google",
+    "category": "analytics",
+    "serviceName": "Google Analytics"
+  },
+  "www.google-analytics.com": {
+    "organisation": "Google",
+    "category": "analytics",
+    "serviceName": "Google Analytics"
+  },
+  "analytics.google.com": {
+    "organisation": "Google",
+    "category": "analytics",
+    "serviceName": "Google Analytics"
+  },
+  "www.googletagmanager.com": {
+    "organisation": "Google",
+    "category": "analytics",
+    "serviceName": "Google Tag Manager"
+  },
+  "googletagmanager.com": {
+    "organisation": "Google",
+    "category": "analytics",
+    "serviceName": "Google Tag Manager"
+  },
+  "googleadservices.com": {
+    "organisation": "Google",
+    "category": "advertising",
+    "serviceName": "Google Ads"
+  },
+  "www.googleadservices.com": {
+    "organisation": "Google",
+    "category": "advertising",
+    "serviceName": "Google Ads"
+  },
+  "doubleclick.net": {
+    "organisation": "Google",
+    "category": "advertising",
+    "serviceName": "Google DoubleClick"
+  },
+  "stats.g.doubleclick.net": {
+    "organisation": "Google",
+    "category": "advertising",
+    "serviceName": "Google DoubleClick"
+  },
+  "pagead2.googlesyndication.com": {
+    "organisation": "Google",
+    "category": "advertising",
+    "serviceName": "Google AdSense"
+  },
+  "facebook.com": {
+    "organisation": "Meta",
+    "category": "social",
+    "serviceName": "Meta"
+  },
+  "www.facebook.com": {
+    "organisation": "Meta",
+    "category": "social",
+    "serviceName": "Meta Pixel"
+  },
+  "connect.facebook.net": {
+    "organisation": "Meta",
+    "category": "social",
+    "serviceName": "Meta Pixel"
+  },
+  "facebook.net": {
+    "organisation": "Meta",
+    "category": "social",
+    "serviceName": "Meta Pixel"
+  },
+  "pixel.facebook.com": {
+    "organisation": "Meta",
+    "category": "advertising",
+    "serviceName": "Meta Pixel"
+  },
+  "segment.io": {
+    "organisation": "Twilio Segment",
+    "category": "analytics",
+    "serviceName": "Segment"
+  },
+  "api.segment.io": {
+    "organisation": "Twilio Segment",
+    "category": "analytics",
+    "serviceName": "Segment"
+  },
+  "cdn.segment.com": {
+    "organisation": "Twilio Segment",
+    "category": "analytics",
+    "serviceName": "Segment"
+  },
+  "mixpanel.com": {
+    "organisation": "Mixpanel",
+    "category": "analytics",
+    "serviceName": "Mixpanel"
+  },
+  "api.mixpanel.com": {
+    "organisation": "Mixpanel",
+    "category": "analytics",
+    "serviceName": "Mixpanel"
+  },
+  "amplitude.com": {
+    "organisation": "Amplitude",
+    "category": "analytics",
+    "serviceName": "Amplitude"
+  },
+  "api2.amplitude.com": {
+    "organisation": "Amplitude",
+    "category": "analytics",
+    "serviceName": "Amplitude"
+  },
+  "hotjar.com": {
+    "organisation": "Hotjar",
+    "category": "analytics",
+    "serviceName": "Hotjar"
+  },
+  "static.hotjar.com": {
+    "organisation": "Hotjar",
+    "category": "analytics",
+    "serviceName": "Hotjar"
+  },
+  "script.hotjar.com": {
+    "organisation": "Hotjar",
+    "category": "analytics",
+    "serviceName": "Hotjar"
+  },
+  "sentry.io": {
+    "organisation": "Sentry",
+    "category": "analytics",
+    "serviceName": "Sentry"
+  },
+  "stripe.com": {
+    "organisation": "Stripe",
+    "category": "payment",
+    "serviceName": "Stripe"
+  },
+  "api.stripe.com": {
+    "organisation": "Stripe",
+    "category": "payment",
+    "serviceName": "Stripe"
+  },
+  "js.stripe.com": {
+    "organisation": "Stripe",
+    "category": "payment",
+    "serviceName": "Stripe"
+  },
+  "paypal.com": {
+    "organisation": "PayPal",
+    "category": "payment",
+    "serviceName": "PayPal"
+  },
+  "www.paypal.com": {
+    "organisation": "PayPal",
+    "category": "payment",
+    "serviceName": "PayPal"
+  },
+  "www.paypalobjects.com": {
+    "organisation": "PayPal",
+    "category": "payment",
+    "serviceName": "PayPal"
+  },
+  "braintree-api.com": {
+    "organisation": "PayPal",
+    "category": "payment",
+    "serviceName": "Braintree"
+  },
+  "twitter.com": {
+    "organisation": "X",
+    "category": "social",
+    "serviceName": "X"
+  },
+  "analytics.twitter.com": {
+    "organisation": "X",
+    "category": "advertising",
+    "serviceName": "X Ads"
+  },
+  "t.co": {
+    "organisation": "X",
+    "category": "social",
+    "serviceName": "X"
+  },
+  "linkedin.com": {
+    "organisation": "LinkedIn",
+    "category": "social",
+    "serviceName": "LinkedIn"
+  },
+  "px.ads.linkedin.com": {
+    "organisation": "LinkedIn",
+    "category": "advertising",
+    "serviceName": "LinkedIn Insight"
+  },
+  "snapchat.com": {
+    "organisation": "Snap Inc.",
+    "category": "social",
+    "serviceName": "Snapchat"
+  },
+  "tr.snapchat.com": {
+    "organisation": "Snap Inc.",
+    "category": "advertising",
+    "serviceName": "Snap Pixel"
+  },
+  "tiktok.com": {
+    "organisation": "TikTok",
+    "category": "social",
+    "serviceName": "TikTok"
+  },
+  "analytics.tiktok.com": {
+    "organisation": "TikTok",
+    "category": "advertising",
+    "serviceName": "TikTok Pixel"
+  },
+  "cloudflare.com": {
+    "organisation": "Cloudflare",
+    "category": "cdn",
+    "serviceName": "Cloudflare"
+  },
+  "cdnjs.cloudflare.com": {
+    "organisation": "Cloudflare",
+    "category": "cdn",
+    "serviceName": "cdnjs"
+  },
+  "cloudfront.net": {
+    "organisation": "Amazon Web Services",
+    "category": "cdn",
+    "serviceName": "CloudFront"
+  },
+  "akamaihd.net": {
+    "organisation": "Akamai",
+    "category": "cdn",
+    "serviceName": "Akamai"
+  },
+  "akamaized.net": {
+    "organisation": "Akamai",
+    "category": "cdn",
+    "serviceName": "Akamai"
+  },
+  "newrelic.com": {
+    "organisation": "New Relic",
+    "category": "analytics",
+    "serviceName": "New Relic"
+  },
+  "bam.nr-data.net": {
+    "organisation": "New Relic",
+    "category": "analytics",
+    "serviceName": "New Relic"
+  },
+  "clarity.ms": {
+    "organisation": "Microsoft",
+    "category": "analytics",
+    "serviceName": "Microsoft Clarity"
+  },
+  "www.clarity.ms": {
+    "organisation": "Microsoft",
+    "category": "analytics",
+    "serviceName": "Microsoft Clarity"
+  },
+  "bat.bing.com": {
+    "organisation": "Microsoft",
+    "category": "advertising",
+    "serviceName": "Microsoft Advertising"
+  },
+  "ads.linkedin.com": {
+    "organisation": "LinkedIn",
+    "category": "advertising",
+    "serviceName": "LinkedIn Ads"
+  },
+  "cdn.shopify.com": {
+    "organisation": "Shopify",
+    "category": "cdn",
+    "serviceName": "Shopify CDN"
+  },
+  "monorail-edge.shopifysvc.com": {
+    "organisation": "Shopify",
+    "category": "analytics",
+    "serviceName": "Shopify Analytics"
+  },
+  "fullstory.com": {
+    "organisation": "FullStory",
+    "category": "analytics",
+    "serviceName": "FullStory"
+  },
+  "rs.fullstory.com": {
+    "organisation": "FullStory",
+    "category": "analytics",
+    "serviceName": "FullStory"
+  },
+  "heap-api.com": {
+    "organisation": "Heap",
+    "category": "analytics",
+    "serviceName": "Heap"
+  },
+  "cdn.heapanalytics.com": {
+    "organisation": "Heap",
+    "category": "analytics",
+    "serviceName": "Heap"
+  },
+  "optimizely.com": {
+    "organisation": "Optimizely",
+    "category": "analytics",
+    "serviceName": "Optimizely"
+  },
+  "logx.optimizely.com": {
+    "organisation": "Optimizely",
+    "category": "analytics",
+    "serviceName": "Optimizely"
+  },
+  "adroll.com": {
+    "organisation": "AdRoll",
+    "category": "advertising",
+    "serviceName": "AdRoll"
+  },
+  "d.adroll.com": {
+    "organisation": "AdRoll",
+    "category": "advertising",
+    "serviceName": "AdRoll"
+  },
+  "criteo.com": {
+    "organisation": "Criteo",
+    "category": "advertising",
+    "serviceName": "Criteo"
+  },
+  "static.criteo.net": {
+    "organisation": "Criteo",
+    "category": "advertising",
+    "serviceName": "Criteo"
+  },
+  "taboola.com": {
+    "organisation": "Taboola",
+    "category": "advertising",
+    "serviceName": "Taboola"
+  },
+  "cdn.taboola.com": {
+    "organisation": "Taboola",
+    "category": "advertising",
+    "serviceName": "Taboola"
+  },
+  "outbrain.com": {
+    "organisation": "Outbrain",
+    "category": "advertising",
+    "serviceName": "Outbrain"
+  },
+  "quantserve.com": {
+    "organisation": "Quantcast",
+    "category": "advertising",
+    "serviceName": "Quantcast"
+  },
+  "scorecardresearch.com": {
+    "organisation": "Comscore",
+    "category": "analytics",
+    "serviceName": "ScorecardResearch"
+  }
+}

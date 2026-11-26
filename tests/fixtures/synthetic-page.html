@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Trace synthetic test page</title>
+  </head>
+  <body>
+    <h1>Trace synthetic fixtures</h1>
+    <p>
+      Uses fake personal data only. Open with Trace monitoring enabled, then click the
+      buttons. Inspect the Trace popup — do not use real customer information.
+    </p>
+    <button id="send-email" type="button">Send labelled email to Segment-like URL</button>
+    <button id="send-phone" type="button">Send labelled phone to Mixpanel-like URL</button>
+    <button id="load-tracker" type="button">Load analytics script (no PII)</button>
+    <pre id="log"></pre>
+    <script>
+      const log = (msg) => {
+        document.getElementById('log').textContent += msg + '\n'
+      }
+
+      document.getElementById('send-email').onclick = async () => {
+        const url =
+          'https://api.segment.io/v1/identify?email=guest.synthetic%40example.com&event=identify'
+        try {
+          await fetch(url, { method: 'GET', mode: 'no-cors' })
+          log('Fired email query request (opaque response expected).')
+        } catch (e) {
+          log('Email request error: ' + e)
+        }
+      }
+
+      document.getElementById('send-phone').onclick = async () => {
+        const body = new URLSearchParams({
+          phone_number: '+1 415-555-0100',
+          event: 'track',
+        })
+        try {
+          await fetch('https://api.mixpanel.com/track', {
+            method: 'POST',
+            mode: 'no-cors',
+            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+            body,
+          })
+          log('Fired phone form request (opaque response expected).')
+        } catch (e) {
+          log('Phone request error: ' + e)
+        }
+      }
+
+      document.getElementById('load-tracker').onclick = () => {
+        const s = document.createElement('script')
+        s.src = 'https://www.google-analytics.com/analytics.js'
+        s.async = true
+        document.body.appendChild(s)
+        log('Injected analytics.js script tag.')
+      }
+    </script>
+  </body>
+</html>
